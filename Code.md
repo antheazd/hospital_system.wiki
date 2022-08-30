@@ -406,7 +406,8 @@ pub fn patients_menu_options() -> u32{
     println!("|1000) <-Exit program           |");
     println!("---------------------------------");
     input::input_num_u32(String::from("Choose option")) //scan and return users choice
-}```
+}
+```
 https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components/display.rs#L14-L32
 
 Doctors menu display and options
