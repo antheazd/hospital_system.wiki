@@ -22,7 +22,7 @@ Here we start a main menu loop which displays main menu and returns user input(f
     'main_menu: loop {
         let input = main_menu();
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L14-L16
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L14-L16  
 display.rs:
 ```
 //Display main menu design
@@ -46,7 +46,7 @@ Scans users choice and if user chooses 1 patient menu from components/display.rs
                 'patients_menu: loop{
                     patients_menu();
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L18-L22
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L18-L22  
 display.rs
 ```
 //Display patients menu design
@@ -67,7 +67,7 @@ Prints id, name and surname from every patient
                         patient.print_basic_info();
                     }
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L24-L28
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L24-L28  
 patient.rs:
 ```
     //Print patients basic info in all patients menu
@@ -81,7 +81,7 @@ Choose from given options
 ```
                     let input = patients_menu_options();
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L29
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L29  
 display.rs:
 ```
 pub fn patients_menu_options() -> u32{
@@ -124,7 +124,7 @@ User can go back to the patients menu by clicking 0
                             }  
                         }
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L31-L51
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L31-L51  
 patient.rs
 ```
     pub fn print_info(&self)-> (){
@@ -142,7 +142,7 @@ patient.rs
             println!("{}", p.to_string().trim_end());}  //Display diagnose in a new line
     }
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components/patient.rs#L47-L60
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components/patient.rs#L47-L60  
 display.rs:
 ```
 //Display exit option
@@ -178,7 +178,7 @@ To break the find by id loop user can press 0
                         }
 ```
 https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L53-L69
-
+   
 patient.rs
 ```
     //Add diagnosis to patients diagnose vector 
@@ -262,7 +262,7 @@ Lists all doctors and their basic info, like in patients menu
                     let input = doctors_menu_options();
                     match input {
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L81-L92
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L81-L92  
 doctor.rs:
 ```
     //Print doctor basic info in all doctors menu
@@ -270,7 +270,7 @@ doctor.rs:
         println!("({}) Doctor {} {}", self.id, self.name.to_string().trim_end(), self.surname.to_string().trim_end()); //Trimming end to remove \n from end of String
     }
 ```
-https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components/doctor.rs#L50-L53
+https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components/doctor.rs#L50-L53  
 display.rs
 ```
 //Display doctors menu design
@@ -352,8 +352,8 @@ Main menu exit or continue scanning if user wants to go to the patient/doctor me
 ```
 https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/main.rs#L125-L129
 
-
-# components.rs
+  
+# components.rs  
 Including modules located inside of components map
 ```
 pub mod doctor;
@@ -362,8 +362,8 @@ pub mod input;
 pub mod display;
 ```
 https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components.rs#L1-L4
-# components
-## display.rs
+# components  
+## display.rs  
 Including input functions from components/input.rs
 ```
 use crate::components::input; //Using input functions from components/input.rs
