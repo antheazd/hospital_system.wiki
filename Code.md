@@ -59,7 +59,7 @@ pub fn patients_menu() -> (){
 ```
 https://github.com/antheazd/hospital_system/blob/c012285fe1f783870bd350969457243c8b1b408c/src/components/display.rs#L14-L20
 
-Prints id, name and surname from every patient
+Prints id, name and surname from every patient  
 Can also be done using for patient in &patients
 ```
                     //Print basic info from all patients
