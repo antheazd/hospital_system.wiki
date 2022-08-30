@@ -1,1 +1,2 @@
-Welcome to the hospital_system wiki!
+# About the project
+The hospital system program was made as an exercise when learning Rust programming language. It implements primary functions that a terminal app like this should have- adding doctors and patients with their info, updating patients' diagnoses and displaying their information. The app consists of 3 menu-s: main, patient's and doctor's menus.
